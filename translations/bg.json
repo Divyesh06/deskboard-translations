@@ -501,7 +501,6 @@
   "Hide Frame": "Скрий рамката",
   "Launching": "Стартиране",
   "Checking for file changes": "Проверка за промени във файловете",
-  "Stops drawing items scrolled out of view, keeping very large boards responsive. Decided automatically unless you set it here.": "Спира изчертаването на елементи, превъртени извън видимата област, като така много големите табла остават отзивчиви. Определя се автоматично, освен ако не го зададете тук.",
   "Virtualise Off-Screen Items": "Виртуализирай елементите извън екрана",
   "Enter a board name": "Въведете име на таблото",
   "A board name cannot contain {chars}": "Името на таблото не може да съдържа {chars}",
@@ -785,5 +784,11 @@
   "Couldn't save the image": "Изображението не можа да бъде запазено",
   "Select a single item to reorder its contents": "Изберете един елемент, за да пренаредите съдържанието му",
   "Drop a folder, not a file": "Пуснете папка, а не файл",
-  "The download stopped responding. Check your connection and try again.": "Изтеглянето спря да отговаря. Проверете връзката си и опитайте отново."
+  "The download stopped responding. Check your connection and try again.": "Изтеглянето спря да отговаря. Проверете връзката си и опитайте отново.",
+  "Adjust the board's zoom to fit different screen sizes.": "Настройва мащаба на таблото според различните размери на екрана.",
+  "Auto-Fit to Screen": "Автоматично побиране в екрана",
+  "Stops drawing items scrolled out of view to improve performance.": "Спира изчертаването на елементи, превъртени извън видимата област, за да подобри производителността.",
+  "To start apps from launchers, Deskboard needs permission. Run this in a terminal, then try again:": "За да стартира приложения чрез стартови икони, Deskboard се нуждае от разрешение. Изпълнете това в терминал и опитайте отново:",
+  "Deskboard from the Snap Store can't start apps from launchers yet. The .deb and .rpm versions can.": "Версията на Deskboard от Snap Store все още не може да стартира приложения чрез стартови икони. Версиите .deb и .rpm могат.",
+  "Deskboard from the Snap Store can only start apps installed on this computer, and this launcher isn't one of them.": "Версията на Deskboard от Snap Store може да стартира само приложения, инсталирани на този компютър, а тази стартова икона не е за такова приложение."
 }

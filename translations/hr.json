@@ -501,7 +501,6 @@
   "Hide Frame": "Sakrij okvir",
   "Launching": "Pokretanje",
   "Checking for file changes": "Provjera promjena datoteka",
-  "Stops drawing items scrolled out of view, keeping very large boards responsive. Decided automatically unless you set it here.": "Prestaje iscrtavati stavke pomaknute izvan vidnog polja, čime vrlo velike ploče ostaju responzivne. Određuje se automatski, osim ako to ovdje ne postavite.",
   "Virtualise Off-Screen Items": "Virtualiziraj stavke izvan zaslona",
   "Enter a board name": "Unesite naziv ploče",
   "A board name cannot contain {chars}": "Naziv ploče ne može sadržavati {chars}",
@@ -785,5 +784,11 @@
   "Couldn't save the image": "Sliku nije moguće spremiti",
   "Select a single item to reorder its contents": "Odaberite jednu stavku da biste promijenili redoslijed njezina sadržaja",
   "Drop a folder, not a file": "Ispustite mapu, a ne datoteku",
-  "The download stopped responding. Check your connection and try again.": "Preuzimanje je prestalo reagirati. Provjerite vezu i pokušajte ponovno."
+  "The download stopped responding. Check your connection and try again.": "Preuzimanje je prestalo reagirati. Provjerite vezu i pokušajte ponovno.",
+  "Adjust the board's zoom to fit different screen sizes.": "Prilagođava zum ploče različitim veličinama zaslona.",
+  "Auto-Fit to Screen": "Automatski prilagodi zaslonu",
+  "Stops drawing items scrolled out of view to improve performance.": "Prestaje iscrtavati stavke pomaknute izvan vidnog polja radi boljih performansi.",
+  "To start apps from launchers, Deskboard needs permission. Run this in a terminal, then try again:": "Za pokretanje aplikacija putem pokretača Deskboardu je potrebno dopuštenje. Pokrenite ovo u terminalu, a zatim pokušajte ponovno:",
+  "Deskboard from the Snap Store can't start apps from launchers yet. The .deb and .rpm versions can.": "Deskboard iz trgovine Snap Store još ne može pokretati aplikacije putem pokretača. Verzije .deb i .rpm mogu.",
+  "Deskboard from the Snap Store can only start apps installed on this computer, and this launcher isn't one of them.": "Deskboard iz trgovine Snap Store može pokretati samo aplikacije instalirane na ovom računalu, a ovaj pokretač nije jedna od njih."
 }

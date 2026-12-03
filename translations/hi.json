@@ -501,7 +501,6 @@
   "Hide Frame": "फ़्रेम छिपाएँ",
   "Launching": "लॉन्च हो रहा है",
   "Checking for file changes": "फ़ाइल परिवर्तनों की जाँच की जा रही है",
-  "Stops drawing items scrolled out of view, keeping very large boards responsive. Decided automatically unless you set it here.": "दृश्य से बाहर स्क्रॉल हो चुके आइटम बनाना बंद कर देता है, जिससे बहुत बड़े बोर्ड भी तेज़ बने रहते हैं। जब तक आप इसे यहाँ सेट नहीं करते, यह अपने आप तय होता है।",
   "Virtualise Off-Screen Items": "ऑफ़-स्क्रीन आइटम वर्चुअलाइज़ करें",
   "Enter a board name": "बोर्ड का नाम दर्ज करें",
   "A board name cannot contain {chars}": "बोर्ड के नाम में {chars} नहीं हो सकते",
@@ -785,5 +784,11 @@
   "Couldn't save the image": "छवि सहेजी नहीं जा सकी",
   "Select a single item to reorder its contents": "इसकी सामग्री का क्रम बदलने के लिए एक ही आइटम चुनें",
   "Drop a folder, not a file": "फ़ाइल नहीं, फ़ोल्डर छोड़ें",
-  "The download stopped responding. Check your connection and try again.": "डाउनलोड ने प्रतिक्रिया देना बंद कर दिया। अपना कनेक्शन जाँचें और दोबारा कोशिश करें।"
+  "The download stopped responding. Check your connection and try again.": "डाउनलोड ने प्रतिक्रिया देना बंद कर दिया। अपना कनेक्शन जाँचें और दोबारा कोशिश करें।",
+  "Adjust the board's zoom to fit different screen sizes.": "अलग-अलग स्क्रीन आकारों के अनुसार बोर्ड का ज़ूम समायोजित करता है।",
+  "Auto-Fit to Screen": "स्क्रीन पर ऑटो-फ़िट करें",
+  "Stops drawing items scrolled out of view to improve performance.": "प्रदर्शन बेहतर करने के लिए दृश्य से बाहर स्क्रॉल हो चुके आइटम बनाना बंद कर देता है।",
+  "To start apps from launchers, Deskboard needs permission. Run this in a terminal, then try again:": "लॉन्चर से ऐप शुरू करने के लिए Deskboard को अनुमति चाहिए। इसे टर्मिनल में चलाएँ, फिर दोबारा कोशिश करें:",
+  "Deskboard from the Snap Store can't start apps from launchers yet. The .deb and .rpm versions can.": "Snap Store वाला Deskboard अभी लॉन्चर से ऐप शुरू नहीं कर सकता। .deb और .rpm संस्करण कर सकते हैं।",
+  "Deskboard from the Snap Store can only start apps installed on this computer, and this launcher isn't one of them.": "Snap Store वाला Deskboard केवल इस कंप्यूटर पर इंस्टॉल किए गए ऐप ही शुरू कर सकता है, और यह लॉन्चर उनमें से नहीं है।"
 }

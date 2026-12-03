@@ -501,7 +501,6 @@
   "Hide Frame": "Rahmen ausblenden",
   "Launching": "Wird gestartet",
   "Checking for file changes": "Dateiänderungen werden geprüft",
-  "Stops drawing items scrolled out of view, keeping very large boards responsive. Decided automatically unless you set it here.": "Zeichnet Elemente nicht mehr, die aus dem sichtbaren Bereich gescrollt wurden, damit auch sehr große Boards reaktionsschnell bleiben. Wird automatisch entschieden, sofern Sie es hier nicht festlegen.",
   "Virtualise Off-Screen Items": "Elemente außerhalb des Bildschirms virtualisieren",
   "Enter a board name": "Geben Sie einen Board-Namen ein",
   "A board name cannot contain {chars}": "Ein Board-Name darf {chars} nicht enthalten",
@@ -785,5 +784,11 @@
   "Couldn't save the image": "Bild konnte nicht gespeichert werden",
   "Select a single item to reorder its contents": "Wählen Sie ein einzelnes Element aus, um seinen Inhalt neu anzuordnen",
   "Drop a folder, not a file": "Legen Sie einen Ordner ab, keine Datei",
-  "The download stopped responding. Check your connection and try again.": "Der Download reagiert nicht mehr. Prüfen Sie Ihre Verbindung und versuchen Sie es erneut."
+  "The download stopped responding. Check your connection and try again.": "Der Download reagiert nicht mehr. Prüfen Sie Ihre Verbindung und versuchen Sie es erneut.",
+  "Adjust the board's zoom to fit different screen sizes.": "Passt den Zoom des Boards an verschiedene Bildschirmgrößen an.",
+  "Auto-Fit to Screen": "Automatisch an Bildschirm anpassen",
+  "Stops drawing items scrolled out of view to improve performance.": "Zeichnet Elemente nicht mehr, die aus dem sichtbaren Bereich gescrollt wurden, um die Leistung zu verbessern.",
+  "To start apps from launchers, Deskboard needs permission. Run this in a terminal, then try again:": "Um Apps über Starter zu öffnen, benötigt Deskboard eine Berechtigung. Führen Sie dies in einem Terminal aus und versuchen Sie es dann erneut:",
+  "Deskboard from the Snap Store can't start apps from launchers yet. The .deb and .rpm versions can.": "Deskboard aus dem Snap Store kann noch keine Apps über Starter öffnen. Die .deb- und .rpm-Versionen können das.",
+  "Deskboard from the Snap Store can only start apps installed on this computer, and this launcher isn't one of them.": "Deskboard aus dem Snap Store kann nur Apps öffnen, die auf diesem Computer installiert sind, und dieser Starter gehört nicht dazu."
 }

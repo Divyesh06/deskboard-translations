@@ -501,7 +501,6 @@
   "Hide Frame": "Masquer le cadre",
   "Launching": "Lancement en cours",
   "Checking for file changes": "Vérification des modifications de fichiers",
-  "Stops drawing items scrolled out of view, keeping very large boards responsive. Decided automatically unless you set it here.": "Cesse de dessiner les éléments sortis de la zone visible, ce qui garde les très grands tableaux réactifs. Déterminé automatiquement, sauf si vous le définissez ici.",
   "Virtualise Off-Screen Items": "Virtualiser les éléments hors écran",
   "Enter a board name": "Saisissez un nom de tableau",
   "A board name cannot contain {chars}": "Un nom de tableau ne peut pas contenir {chars}",
@@ -785,5 +784,11 @@
   "Couldn't save the image": "Impossible d'enregistrer l'image",
   "Select a single item to reorder its contents": "Sélectionnez un seul élément pour réorganiser son contenu",
   "Drop a folder, not a file": "Déposez un dossier, pas un fichier",
-  "The download stopped responding. Check your connection and try again.": "Le téléchargement ne répond plus. Vérifiez votre connexion et réessayez."
+  "The download stopped responding. Check your connection and try again.": "Le téléchargement ne répond plus. Vérifiez votre connexion et réessayez.",
+  "Adjust the board's zoom to fit different screen sizes.": "Ajuste le zoom du tableau aux différentes tailles d'écran.",
+  "Auto-Fit to Screen": "Ajustement automatique à l'écran",
+  "Stops drawing items scrolled out of view to improve performance.": "Cesse de dessiner les éléments sortis de la zone visible afin d'améliorer les performances.",
+  "To start apps from launchers, Deskboard needs permission. Run this in a terminal, then try again:": "Pour démarrer des applications depuis des lanceurs, Deskboard a besoin d'une autorisation. Exécutez ceci dans un terminal, puis réessayez :",
+  "Deskboard from the Snap Store can't start apps from launchers yet. The .deb and .rpm versions can.": "La version de Deskboard du Snap Store ne peut pas encore démarrer d'applications depuis des lanceurs. Les versions .deb et .rpm le peuvent.",
+  "Deskboard from the Snap Store can only start apps installed on this computer, and this launcher isn't one of them.": "La version de Deskboard du Snap Store ne peut démarrer que les applications installées sur cet ordinateur, et ce lanceur ne correspond à aucune d'elles."
 }

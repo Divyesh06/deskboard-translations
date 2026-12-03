@@ -501,7 +501,6 @@
   "Hide Frame": "Hide Frame",
   "Launching": "Launching",
   "Checking for file changes": "Checking for file changes",
-  "Stops drawing items scrolled out of view, keeping very large boards responsive. Decided automatically unless you set it here.": "Stops drawing items scrolled out of view, keeping very large boards responsive. Decided automatically unless you set it here.",
   "Virtualise Off-Screen Items": "Virtualise Off-Screen Items",
   "Enter a board name": "Enter a board name",
   "A board name cannot contain {chars}": "A board name cannot contain {chars}",
@@ -785,5 +784,11 @@
   "Couldn't save the image": "Couldn't save the image",
   "Select a single item to reorder its contents": "Select a single item to reorder its contents",
   "Drop a folder, not a file": "Drop a folder, not a file",
-  "The download stopped responding. Check your connection and try again.": "The download stopped responding. Check your connection and try again."
+  "The download stopped responding. Check your connection and try again.": "The download stopped responding. Check your connection and try again.",
+  "Adjust the board's zoom to fit different screen sizes.": "Adjust the board's zoom to fit different screen sizes.",
+  "Auto-Fit to Screen": "Auto-Fit to Screen",
+  "Stops drawing items scrolled out of view to improve performance.": "Stops drawing items scrolled out of view to improve performance.",
+  "To start apps from launchers, Deskboard needs permission. Run this in a terminal, then try again:": "To start apps from launchers, Deskboard needs permission. Run this in a terminal, then try again:",
+  "Deskboard from the Snap Store can't start apps from launchers yet. The .deb and .rpm versions can.": "Deskboard from the Snap Store can't start apps from launchers yet. The .deb and .rpm versions can.",
+  "Deskboard from the Snap Store can only start apps installed on this computer, and this launcher isn't one of them.": "Deskboard from the Snap Store can only start apps installed on this computer, and this launcher isn't one of them."
 }

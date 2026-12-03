@@ -501,7 +501,6 @@
   "Hide Frame": "Ocultar moldura",
   "Launching": "Iniciando",
   "Checking for file changes": "Verificando alterações nos arquivos",
-  "Stops drawing items scrolled out of view, keeping very large boards responsive. Decided automatically unless you set it here.": "Para de desenhar os itens que saem da área visível, mantendo quadros muito grandes responsivos. É decidido automaticamente, a menos que você defina aqui.",
   "Virtualise Off-Screen Items": "Virtualizar itens fora da tela",
   "Enter a board name": "Digite um nome para o quadro",
   "A board name cannot contain {chars}": "O nome do quadro não pode conter {chars}",
@@ -785,5 +784,11 @@
   "Couldn't save the image": "Não foi possível salvar a imagem",
   "Select a single item to reorder its contents": "Selecione um único item para reordenar seu conteúdo",
   "Drop a folder, not a file": "Solte uma pasta, não um arquivo",
-  "The download stopped responding. Check your connection and try again.": "O download parou de responder. Verifique sua conexão e tente novamente."
+  "The download stopped responding. Check your connection and try again.": "O download parou de responder. Verifique sua conexão e tente novamente.",
+  "Adjust the board's zoom to fit different screen sizes.": "Ajusta o zoom do quadro a diferentes tamanhos de tela.",
+  "Auto-Fit to Screen": "Ajuste Automático à Tela",
+  "Stops drawing items scrolled out of view to improve performance.": "Para de desenhar os itens que saem da área visível para melhorar o desempenho.",
+  "To start apps from launchers, Deskboard needs permission. Run this in a terminal, then try again:": "Para iniciar aplicativos a partir de lançadores, o Deskboard precisa de permissão. Execute isto em um terminal e tente novamente:",
+  "Deskboard from the Snap Store can't start apps from launchers yet. The .deb and .rpm versions can.": "O Deskboard da Snap Store ainda não consegue iniciar aplicativos a partir de lançadores. As versões .deb e .rpm conseguem.",
+  "Deskboard from the Snap Store can only start apps installed on this computer, and this launcher isn't one of them.": "O Deskboard da Snap Store só consegue iniciar aplicativos instalados neste computador, e este lançador não é um deles."
 }

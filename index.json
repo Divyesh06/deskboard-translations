@@ -4,49 +4,49 @@
       "name": "English",
       "code": "en",
       "file": "translations/en.json",
-      "version": 17
+      "version": 18
     },
     {
       "name": "Hindi",
       "code": "hi",
       "file": "translations/hi.json",
-      "version": 18
+      "version": 19
     },
     {
       "name": "Spanish",
       "code": "es",
       "file": "translations/es.json",
-      "version": 18
+      "version": 19
     },
     {
       "name": "German",
       "code": "de",
       "file": "translations/de.json",
-      "version": 18
+      "version": 19
     },
     {
       "name": "French",
       "code": "fr",
       "file": "translations/fr.json",
-      "version": 18
+      "version": 19
     },
     {
       "name": "Croatian",
       "code": "hr",
       "file": "translations/hr.json",
-      "version": 18
+      "version": 19
     },
     {
       "name": "Portuguese (Brazil)",
       "code": "pt-br",
       "file": "translations/pt-br.json",
-      "version": 19
+      "version": 20
     },
     {
       "name": "Bulgarian",
       "code": "bg",
       "file": "translations/bg.json",
-      "version": 8
+      "version": 9
     }
   ]
 }
